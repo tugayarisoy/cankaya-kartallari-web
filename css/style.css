@@ -1,0 +1,512 @@
+/* Çankaya Kartalları Spor Kulübü - Stil Dosyası */
+
+/* Renk paleti (referans için, kod içinde kullanılacak):
+   Siyah:   #141210
+   Turuncu: #E8720C
+   Beyaz:   #FFFFFF
+*/
+
+/* --- Genel sıfırlama (reset) --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #141210;
+  background-color: #F4F1EA;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+/* --- Header / Üst menü --- */
+.header {
+  background-color: #141210;
+  padding: 20px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.header-logo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+}
+
+.header-logo:hover .header-title {
+  color: #F0A868;
+}
+
+.header-logo-circle {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background-color:#FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 18px;
+  color: #141210;
+}
+.header-logo-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.header-title {
+  color: #F4F1EA;
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 0.3px;
+  transition: color 0.2s ease;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: #FFFFFF;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 4px 8px;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.nav-menu a {
+  color: #D8D5CE;
+  font-size: 16px;
+}
+
+.nav-menu a:hover {
+  color: #F0A868;
+}
+
+.nav-menu a.active {
+  color: #F0A868;
+}
+
+/* --- Hero bölümü --- */
+.hero {
+  padding: 48px 24px 36px;
+  text-align: center;
+  border-bottom: 1px solid #E5E2DB;
+}
+
+.hero-badge {
+  width: 180px;
+  height: 180px;
+  /* border-radius: 50%;
+  background-color: #141210;
+  border: 2px solid #E8720C; */ 
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+
+.hero-badge img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-title {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+/* --- Gelecek maç şeridi --- */
+.next-match {
+  background-color: #FAF8F5;
+  padding: 20px 24px;
+  border-bottom: 1px solid #E5E2DB;
+}
+
+.next-match-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+
+.next-match-label {
+  color: #5F5E5A;
+}
+
+.next-match-team {
+  font-weight: bold;
+}
+
+.next-match-vs {
+  background-color: #E8720C;
+  color: #FFFFFF;
+  padding: 3px 10px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+/* --- Takım kartları --- */
+.teams {
+  padding: 24px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+}
+
+.team-card {
+  border: 1px solid #E5E2DB;
+  border-radius: 8px;
+  padding: 16px;
+  text-align: center;
+  transition: border-color 0.2s ease;
+}
+
+.team-card:hover {
+  border-color: #E8720C;
+}
+
+.team-card-icon {
+  font-size: 22px;
+}
+
+.team-card-name {
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.team-card-sub {
+  font-size: 13px;
+  color: #5F5E5A;
+  margin-top: 5px;
+}
+
+/* --- İletişim barı (footer) --- */
+.contact-bar {
+  background-color: #141210;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  flex-wrap: wrap;
+  margin-top: auto;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #D8D5CE;
+}
+
+.contact-icon {
+  color: #E8720C;
+}
+
+/* --- Takım sayfası: sayfa başlığı --- */
+.page-title {
+  padding: 32px 24px 16px;
+  text-align: center;
+}
+
+.page-title h1 {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* --- Kadro listesi --- */
+.squad {
+  padding: 8px 24px 32px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.squad h2 {
+  font-size: 16px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #E5E2DB;
+  padding-bottom: 8px;
+}
+
+.squad-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.squad-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 0;
+  border-bottom: 1px solid #F0EEE9;
+  font-size: 14px;
+}
+
+.squad-number {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: #141210;
+  color: #E8720C;
+  font-weight: bold;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.squad-name {
+  font-weight: bold;
+}
+
+.squad-position {
+  color: #5F5E5A;
+  margin-left: auto;
+  font-size: 12px;
+}
+
+/* --- Galeri --- */
+.gallery {
+  padding: 8px 24px 32px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.gallery h2 {
+  font-size: 16px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #E5E2DB;
+  padding-bottom: 8px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px;
+}
+
+.gallery-item {
+  height: 120px;
+  border-radius: 6px;
+  background-color: #F0EEE9;
+  color: #888680;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+}
+
+/* --- Açılır Menü (Dropdown) Stilleri --- */
+.dropdown-parent {
+  position: relative;
+}
+
+.dropdown {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #141210;
+  min-width: 160px;
+  border-radius: 6px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+  padding: 8px 0;
+  z-index: 100;
+}
+
+.dropdown li {
+  width: 100%;
+}
+
+.dropdown li a {
+  display: block;
+  padding: 10px 16px;
+  color: #D8D5CE;
+  font-size: 13px;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.dropdown li a:hover {
+  background-color: #221F1C;
+  color: #E8720C;
+}
+
+/* Masaüstünde: fare üzerine gelince aç */
+.dropdown-parent:hover .dropdown {
+  display: block;
+}
+
+/* Klavyeyle Tab ile gelince de aç (erişilebilirlik) */
+.dropdown-parent:focus-within .dropdown {
+  display: block;
+}
+
+/* --- Erişilebilirlik: skip-link --- */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 12px;
+  background-color: #141210;
+  color: #FFFFFF;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: 13px;
+  z-index: 1000;
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+/* --- Erişilebilirlik: klavye odak (focus) göstergesi --- */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #E8720C;
+  outline-offset: 2px;
+}
+
+/* --- İletişim Formu Stilleri --- */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 13px;
+  font-weight: bold;
+  color: #141210;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 10px 12px;
+  border: 1px solid #E5E2DB;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 13px;
+  background-color: #FAF8F5;
+  color: #141210;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #E8720C;
+}
+
+.submit-btn {
+  background-color: #141210;
+  color: #FFFFFF;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.submit-btn:hover {
+  background-color: #E8720C;
+  color: #FFFFFF;
+}
+
+/* --- Mobil görünüm (640px altı ekranlar) --- */
+@media (max-width: 640px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-menu {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    gap: 0;
+    text-align: center;
+  }
+
+  .nav-menu.open {
+    display: flex;
+  }
+
+  .nav-menu > li {
+    width: 100%;
+    padding: 10px 0;
+    border-top: 1px solid #2A2822;
+  }
+
+  .header {
+    position: relative;
+  }
+
+  /* Mobilde "Takımlarımız" alt menüsü: hover değil, tıklama ile açılır */
+  .dropdown-parent .dropdown {
+    display: none;
+    position: static;
+    box-shadow: none;
+    background-color: #1C1A17;
+    margin-top: 8px;
+    border-radius: 0;
+  }
+
+  /* Mobilde fare üzerine gelme (hover) devre dışı, sadece JS'in açtığı .open class'ı geçerli */
+  .dropdown-parent:hover .dropdown {
+    display: none;
+  }
+
+  .dropdown-parent.open .dropdown {
+    display: flex;
+    flex-direction: column;
+  }
+}
